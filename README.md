@@ -4,14 +4,6 @@ A dependency-free diagnostic collector for investigating 1DevTool becoming progr
 
 The collector is diagnostic only. It does not change 1DevTool, terminate processes, or alter system settings. It writes only its own report directory and ZIP archive.
 
-## What to send customers
-
-For the simplest support flow, send the customer these two files:
-
-- `collect-1devtool-long-session-diagnostics.mjs`
-- [`docs/USER-GUIDE.md`](docs/USER-GUIDE.md)
-
-Ask for two reports: one healthy `baseline` capture shortly after starting 1DevTool and one `lagging` capture when the slowdown appears.
 
 ## Quick start
 
