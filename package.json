@@ -1,0 +1,18 @@
+{
+  "name": "1devtool-performance-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-platform diagnostic collector for long-running 1DevTool performance problems",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "help": "node ./collect-1devtool-long-session-diagnostics.mjs --help",
+    "baseline": "node ./collect-1devtool-long-session-diagnostics.mjs --label baseline",
+    "lagging": "node ./collect-1devtool-long-session-diagnostics.mjs --label lagging",
+    "snapshot": "node ./collect-1devtool-long-session-diagnostics.mjs --label snapshot --duration 0",
+    "check": "node --check ./collect-1devtool-long-session-diagnostics.mjs"
+  }
+}
+
